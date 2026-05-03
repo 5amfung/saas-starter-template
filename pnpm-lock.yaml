@@ -391,8 +391,8 @@ importers:
         specifier: ^14.6.1
         version: 14.6.1(@testing-library/dom@10.4.1)
       '@turbo/gen':
-        specifier: ^2.9.3
-        version: 2.9.3(@types/node@25.6.2)
+        specifier: ^2.9.8
+        version: 2.9.10(@types/node@25.6.2)
       '@types/node':
         specifier: ^25.6.0
         version: 25.6.2
@@ -3772,8 +3772,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/gen@2.9.3':
-    resolution: {integrity: sha512-TyBmzC1FOzVEFO4qD4rZvZzpXAr3sieRczw2aeBP+1K9YAeNUtL/w74Ug+k4jvF7Z0TOwWZQAh6DHjOWvuudTQ==}
+  '@turbo/gen@2.9.10':
+    resolution: {integrity: sha512-o3bUtbZwgZvum1iWIjEE6pxtfKspb9T/3BXpPOXAkIf8Zvh1GTGfS5qk8K3ChOK1BrU4QAtmUtKG02ZykABO3g==}
     hasBin: true
 
   '@turbo/linux-64@2.9.3':
@@ -10509,7 +10509,7 @@ snapshots:
   '@turbo/darwin-arm64@2.9.3':
     optional: true
 
-  '@turbo/gen@2.9.3(@types/node@25.6.2)':
+  '@turbo/gen@2.9.10(@types/node@25.6.2)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@25.6.2)
       esbuild: 0.25.12
