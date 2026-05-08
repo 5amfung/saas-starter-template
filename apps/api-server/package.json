@@ -15,10 +15,10 @@
   },
   "dependencies": {
     "@hono/node-server": "^1.19.13",
-    "hono": "^4.12.14"
+    "hono": "^4.12.16"
   },
   "devDependencies": {
-    "@types/node": "^25.2.2",
+    "@types/node": "^25.6.0",
     "@workspace/eslint-config": "workspace:*",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",
