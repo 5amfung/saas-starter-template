@@ -23,7 +23,9 @@ function createTestStorage(): Storage {
 
 // Node 25 exposes an experimental localStorage that Vitest's jsdom environment
 // can inherit without the browser Storage API methods.
-if (typeof globalThis.localStorage.clear !== 'function') {
+const localStorageCandidate = globalThis.localStorage as Storage | undefined;
+
+if (typeof localStorageCandidate?.clear !== 'function') {
   Object.defineProperty(globalThis, 'localStorage', {
     configurable: true,
     value: createTestStorage(),
