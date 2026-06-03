@@ -90,7 +90,7 @@
     "@workspace/eslint-config": "workspace:*",
     "@workspace/test-utils": "workspace:*",
     "@react-email/preview-server": "5.2.9",
-    "@react-email/render": "^1.4.0",
+    "@react-email/render": "^2.0.8",
     "drizzle-kit": "^0.31.10",
     "jsdom": "^28.1.0",
     "react-email": "^6.0.5",
